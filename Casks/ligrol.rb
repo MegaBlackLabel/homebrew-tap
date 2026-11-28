@@ -5,8 +5,7 @@ cask "ligrol" do
   sha256 arm:   "81ac2aba3d3b53813276f4c0f7d82e7751418cd84eb98521fe3d9ed35f2fc293",
          intel: "f0bead81b482af164a086092f88d3700711fa8613982625253f50763fb5ffa5a"
 
-  url "https://github.com/MegaBlackLabel/ligrol-app/releases/download/v#{version}/ligrol-#{version}-#{arch}-macos.dmg",
-      verified: "github.com/MegaBlackLabel/ligrol-app/"
+  url "https://github.com/MegaBlackLabel/ligrol-app/releases/download/v#{version}/ligrol-#{version}-#{arch}-macos.dmg"
   name "Ligrol"
   desc "Desktop bookshelf and reader for purchased doujinshi"
   homepage "https://ligrol.app/"
