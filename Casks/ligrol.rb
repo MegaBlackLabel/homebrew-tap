@@ -1,9 +1,9 @@
 cask "ligrol" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.3.0"
-  sha256 arm:   "2a383a5523f7afb726947a5d32d2c5471324efd3248e64602f179c52e62f9f49",
-         intel: "9b85d918beeb7921852fd4a3c52aabc813d59c69fce59560ce666db129abe38b"
+  version "0.3.11"
+  sha256 arm:   "81ac2aba3d3b53813276f4c0f7d82e7751418cd84eb98521fe3d9ed35f2fc293",
+         intel: "f0bead81b482af164a086092f88d3700711fa8613982625253f50763fb5ffa5a"
 
   url "https://github.com/MegaBlackLabel/ligrol-app/releases/download/v#{version}/ligrol-#{version}-#{arch}-macos.dmg",
       verified: "github.com/MegaBlackLabel/ligrol-app/"
